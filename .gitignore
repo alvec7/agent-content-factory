@@ -1,0 +1,21 @@
+# сессии входа и секреты
+auth.json
+*.env
+.env*
+
+# рабочие файлы рендера и сборки
+frames/
+frames_tmp/
+stills/
+out/
+v[0-9]*/
+*.mp4
+*.mov
+*.wav
+*.flac
+*.mp3
+
+# служебное
+__pycache__/
+node_modules/
+.DS_Store
