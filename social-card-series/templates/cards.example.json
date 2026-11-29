@@ -1,0 +1,32 @@
+{
+  "style": {
+    "bg": "#F2F2EE",
+    "ink": "#1B1C1F",
+    "muted": "#6E6F73",
+    "titleFont": "Inter",
+    "textFont": "Inter",
+    "fontsCss": "fonts/fonts.css",
+    "logo": "assets/logo.png",
+    "accents": { "a1": "#1F6FEB", "a2": "#D6336C", "a3": "#2B8A3E", "light": "#FFD43B" },
+    "darkTextOn": ["light"],
+    "disclaimer": "По данным <источник>"
+  },
+  "cards": [
+    {
+      "id": "00",
+      "accent": "a1",
+      "title": "новая модель:",
+      "plate": "что показали тесты",
+      "text": "Результаты новой модели в цифрах",
+      "object": "objects/00.png"
+    },
+    {
+      "id": "01",
+      "accent": "a2",
+      "title": "решает задачи",
+      "plate": "в 3 раза быстрее",
+      "text": "Короткое пояснение цифры одной фразой.",
+      "object": "objects/01.png"
+    }
+  ]
+}
